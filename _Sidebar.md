@@ -1,1 +1,4 @@
-[venues](api/services/content-management-service/venues.md)
+* API
+    * Services
+        * Content Management
+            * [Venues](venues)
