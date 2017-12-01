@@ -1,1 +1,1 @@
-Init sidebar
+[venues](api/services/content-management-service/venues.md)
