@@ -1,24 +1,24 @@
 Venues API intended for work with location hierarchy (venues/screen groups/screens)
 
 ### API Resources
-```
-api/venues
-api/venues/{id}
+
+[api/venues](#resource-uri-apivenues)
+
 api/venues/{id}/screen_groups/{group_id}
+
 api/venues/{id}/screen_groups/{group_id}/screens/{screen_id}
-```
+
 
 ## Resource URI: `api/venues`
 
 ### HTTP GET
 
-Lambda name: get_venues_list
-
-Handler: src/venues/list.list
-
-Responsibility: Return list of all venues
-
-Authorisation required: No
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | get_venues_list          |
+| Handler               | src/venues/list.list     |
+| Responsibility        | Return list of all venues|
+| Authorisation required| No                       |
 
 #### Example
 ##### Request:
@@ -55,13 +55,12 @@ curl --request GET \
 
 ### HTTP POST
 
-Lambda name: create_venue
-
-Handler: src/venues/create.create
-
-Responsibility: Create a new venue (with screen groups and screens)
-
-Authorisation required: YES
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | create_venue             |
+| Handler               | src/venues/create.create |
+| Responsibility        | Create a new venue (with screen groups and screens)|
+| Authorisation required| Yes                      |
 
 #### Example
 ##### Request body:
