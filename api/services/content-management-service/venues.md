@@ -37,17 +37,17 @@ curl --request GET \
         "id": "84708ff0-bf14-11e7-a1d0-892f083250cb",
         "name": "My Restaurant",
         "_rev": 17,
-        "screen_groups": [
+        "screen_groups":[
             {
                 "name": "Touch",
                 "id": "203ee7e0-ceb7-11e7-aaa7-85a989d96d36",
                 "screens": [
                     {
-                        "name": "A"
+                        "name": "A",
+                        "id": "98d55b60-bf14-11e7-aa48-0726560101c1"
                     }
-                ],
-                "id": "98d55b60-bf14-11e7-aa48-0726560101c1"
             }
+            ]
         ]
     }
 ]
