@@ -46,8 +46,8 @@ curl --request GET \
                         "name": "A",
                         "id": "98d55b60-bf14-11e7-aa48-0726560101c1"
                     }
+                ]
             }
-            ]
         ]
     }
 ]
