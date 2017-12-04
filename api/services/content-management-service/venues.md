@@ -4,6 +4,8 @@ Venues API intended for work with location hierarchy (venues/screen groups/scree
 
 [api/venues](#resource-uri-apivenues)
 
+api/venues/{id}
+
 api/venues/{id}/screen_groups/{group_id}
 
 api/venues/{id}/screen_groups/{group_id}/screens/{screen_id}
@@ -89,7 +91,7 @@ curl --request POST \
 ```
 
 ##### Response:
-```
+```json
 {
     "id": "9e028eb0-d8fe-11e7-9bde-e16d945fa63f",
     "name": "My restaurant",
@@ -109,3 +111,86 @@ curl --request POST \
 }
 ```
 
+## Resource URI: `api/venues/{id}`
+
+### HTTP PUT
+
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | update_venue             |
+| Handler               | src/venues/update.update |
+| Responsibility        | Update venue (screen group and screens|
+| Authorisation required| Yes                      |
+
+#### Example
+##### Request body:
+```json
+{
+    "name": "My restaurant",
+    "id": "84708ff0-bf14-11e7-a1d0-892f083250cb",
+    "_rev": 0,
+    "screen_groups": [
+        {
+            "name": "Touch",
+            "screens": [
+                {
+                    "name": "B"
+                }
+        	]
+        }
+    ]
+}
+```
+##### Request:
+```bash
+curl --request PUT \
+  --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+  --header <Authentication Token> \
+  --header 'content-type: application/json' \
+  --data <Request Body>
+```
+
+##### Response:
+```json
+{
+    "id": "9e028eb0-d8fe-11e7-9bde-e16d945fa63f",
+    "name": "My restaurant",
+    "_rev": 1,
+    "screen_groups": [
+        {
+            "name": "Touch",
+            "screens": [
+                {
+                    "name": "B",
+                    "id": "cd95afa0-d911-11e7-ba25-f17047ae6151"
+                }
+            ],
+            "id": "cd958890-d911-11e7-ba25-f17047ae6151"
+        }
+    ]
+}
+```
+
+### HTTP DELETE
+
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | delete_venue             |
+| Handler               | src/venues/delete.delete |
+| Responsibility        | Delete venue             |
+| Authorisation required| Yes                      |
+
+#### Example
+
+##### Request:
+```bash
+curl --request PUT \
+  --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+  --header <Authentication Token> \
+  --header 'content-type: application/json'
+```
+
+##### Response:
+```
+Status: 200 OK
+```
