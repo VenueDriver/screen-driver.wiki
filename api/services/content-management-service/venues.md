@@ -2,13 +2,12 @@ Venues API intended for work with location hierarchy (venues/screen groups/scree
 
 ### API Resources
 
-[api/venues](#resource-uri-apivenues)
-
-[api/venues/{id}](#resource-uri-apivenuesid)
-
-[api/venues/{id}/screen_groups/{group_id}](#resource-uri-apivenuesidscreen_groupsgroup_id)
-
-[api/venues/{id}/screen_groups/{group_id}/screens/{screen_id}](#resource-uri-apivenuesidscreen_groupsgroup_idscreensscreen_id)
+| Endpoint              | Supported HTTP methods   |
+|-----------------------|--------------------------|
+|[api/venues](#resource-uri-apivenues)|[GET](#http-get), [POST](#http-post)|
+|[api/venues/{id}](#resource-uri-apivenuesid)|[PUT](#http-put), [DELETE](#http-delete)|
+|[api/venues/{id}/screen_groups/{group_id}](#resource-uri-apivenuesidscreen_groupsgroup_id)|[DELETE](#http-delete-1)|
+|[api/venues/{id}/screen_groups/{group_id}/screens/{screen_id}](#resource-uri-apivenuesidscreen_groupsgroup_idscreensscreen_id)|[DELETE](#http-delete-1)|
 
 
 ## Resource URI: `api/venues`
