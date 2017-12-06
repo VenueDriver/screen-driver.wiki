@@ -75,7 +75,7 @@ curl --request GET \
                 {
                     "name": "A"
                 }
-        	]
+            ]
         }
     ]
 }
