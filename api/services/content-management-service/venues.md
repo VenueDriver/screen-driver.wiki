@@ -203,7 +203,7 @@ Status: 200 OK
 |-----------------------|--------------------------|
 | Lambda name           | delete_screen_group                   |
 | Handler               | src/venues/delete_screen_group.delete |
-| Responsibility        | Delete venue                          |
+| Responsibility        | Delete screen group in venue          |
 | Authorisation required| Yes                                   |
 
 #### Example
