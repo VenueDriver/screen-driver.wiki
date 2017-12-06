@@ -1,5 +1,5 @@
 * API
     * Services
         * Content Management
-            * [Content](content)
-            * [Venues](venues)
+            * [Content](Content-API)
+            * [Venues](Venues-API)
