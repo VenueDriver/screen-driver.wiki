@@ -4,9 +4,9 @@ Venues API intended for work with location hierarchy (venues/screen groups/scree
 
 [api/venues](#resource-uri-apivenues)
 
-api/venues/{id}
+[api/venues/{id}](#resource-uri-apivenuesid)
 
-api/venues/{id}/screen_groups/{group_id}
+[api/venues/{id}/screen_groups/{group_id}](#resource-uri-apivenuesidscreen_groupsgroup_id)
 
 api/venues/{id}/screen_groups/{group_id}/screens/{screen_id}
 
@@ -184,8 +184,34 @@ curl --request PUT \
 
 ##### Request:
 ```bash
-curl --request PUT \
+curl --request DELETE \
   --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+  --header <Authentication Token> \
+  --header 'content-type: application/json'
+```
+
+##### Response:
+```
+Status: 200 OK
+```
+
+## Resource URI: `api/venues/{id}/screen_groups/{group_id}`
+
+### HTTP DELETE
+
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | delete_screen_group                   |
+| Handler               | src/venues/delete_screen_group.delete |
+| Responsibility        | Delete venue                          |
+| Authorisation required| Yes                                   |
+
+#### Example
+
+##### Request:
+```bash
+curl --request DELETE \
+  --url https://<Your Domain>/<Stage>/api/venues/<venue_id>/screen_groups/<group_id> \
   --header <Authentication Token> \
   --header 'content-type: application/json'
 ```
