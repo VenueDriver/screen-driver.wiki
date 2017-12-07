@@ -42,10 +42,9 @@ curl --request GET \
             "forciblyEnabled": false,
             "_rev": 65,
             "config": {
-                <screen_id>: <content_id>,
+                "<screen_id>": "<content_id>",
                 "203ee7e0-ceb7-11e7-aaa7-85a989d96d36": "5d592920-cebb-11e7-8412-27a3d77ad0a3",
-                "cd95afa0-d911-11e7-ba25-f17047ae6151": "83870720-da9b-11e7-b8d4-2b9e0a53fc42",
-                ...
+                "cd95afa0-d911-11e7-ba25-f17047ae6151": "83870720-da9b-11e7-b8d4-2b9e0a53fc42"
             }
         },
         ...
@@ -83,9 +82,9 @@ curl --request GET \
 	"name": "New Year",
 	"enabled": true,
 	"forciblyEnabled": false,
-	"priority": "ef48d7d3"
+	"priority": "ef48d7d3",
 	"config": {
-	    <screen_id>: <content_id>
+	    "<screen_id>": "<content_id>"
 	}
 }
 ```
@@ -106,7 +105,7 @@ curl --request POST \
     "enabled": true,
     "forciblyEnabled": false,
     "priority": "ef48d7d3",
-    "config": {<screen_id>: <content_id>},
+    "config": {"<screen_id>": "<content_id>"},
     "_rev": 0
 }
 ```
