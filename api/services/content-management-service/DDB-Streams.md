@@ -70,11 +70,11 @@ Kiosk should listen this events and change the content according to this changes
         "_rev": 16,
         "screen_groups": [
           {
-            "id": "98d55b60-bf14-11e7-aa48-0726560101c1"
+            "id": "98d55b60-bf14-11e7-aa48-0726560101c1",
             "name": "Touch Screens",
             "screens": [
               {
-                "id": "203ee7e0-ceb7-11e7-aaa7-85a989d96d36"
+                "id": "203ee7e0-ceb7-11e7-aaa7-85a989d96d36",
                 "name": "A",
               },
               {
