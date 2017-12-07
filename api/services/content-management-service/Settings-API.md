@@ -109,3 +109,78 @@ curl --request POST \
     "_rev": 0
 }
 ```
+
+## Resource URI: `api/settings/{id}`
+
+### HTTP PUT
+
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | update_setting           |
+| Handler               | src/settings/update.update|
+| Responsibility        | Update setting           |
+| Authorisation required| Yes                      |
+
+#### Example
+##### Request body:
+```json
+{
+	"id":"18b65950-db36-11e7-8767-8d3270df2907",
+	"enabled":false,
+	"forciblyEnabled":false,
+	"priority":"ef48d7d3",
+	"name":"New Year Party",
+	"_rev":0,
+	"config":{
+		"84708ff0-bf14-11e7-a1d0-892f083250cb":"5b4ba440-d8df-11e7-9cfa-7d86819ba825"
+	}
+}
+```
+##### Request:
+```bash
+curl --request PUT \
+  --url https://<Your Domain>/<Stage>/api/content/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+  --header <Authentication Token> \
+  --header 'content-type: application/json' \
+  --data <Request Body>
+```
+
+##### Response:
+```json
+{
+	"id":"18b65950-db36-11e7-8767-8d3270df2907",
+	"enabled":false,
+	"forciblyEnabled":false,
+	"priority":"ef48d7d3",
+	"name":"New Year Party",
+	"_rev":1,
+	"config":{
+		"84708ff0-bf14-11e7-a1d0-892f083250cb":"5b4ba440-d8df-11e7-9cfa-7d86819ba825"
+	}
+}
+```
+
+
+### HTTP DELETE
+
+| Property              | Value                    |
+|-----------------------|--------------------------|
+| Lambda name           | delete_setting           |
+| Handler               | src/setting/delete.delete|
+| Responsibility        | Delete setting           |
+| Authorisation required| Yes                      |
+
+#### Example
+
+##### Request:
+```bash
+curl --request DELETE \
+  --url https://<Your Domain>/<Stage>/api/content/18b65950-db36-11e7-8767-8d3270df2907 \
+  --header <Authentication Token> \
+  --header 'content-type: application/json'
+```
+
+##### Response:
+```
+Status: 200 OK
+```
