@@ -94,6 +94,7 @@ curl --request POST \
 {
     "id": "9e028eb0-d8fe-11e7-9bde-e16d945fa63f",
     "name": "My restaurant",
+    "_rev": 0,
     "screen_groups": [
         {
             "id": "9e13ccc0-d8fe-11e7-9bde-e16d945fa63f",
@@ -105,8 +106,7 @@ curl --request POST \
                 }
             ]
         }
-    ],
-    "_rev": 0
+    ]
 }
 ```
 
@@ -125,8 +125,8 @@ curl --request POST \
 ##### Request body:
 ```json
 {
-    "name": "My restaurant",
     "id": "84708ff0-bf14-11e7-a1d0-892f083250cb",
+    "name": "My restaurant",
     "_rev": 0,
     "screen_groups": [
         {
@@ -157,14 +157,14 @@ curl --request PUT \
     "_rev": 1,
     "screen_groups": [
         {
+            "id": "cd958890-d911-11e7-ba25-f17047ae6151",
             "name": "Touch",
             "screens": [
                 {
                     "name": "B",
                     "id": "cd95afa0-d911-11e7-ba25-f17047ae6151"
                 }
-            ],
-            "id": "cd958890-d911-11e7-ba25-f17047ae6151"
+            ]
         }
     ]
 }
