@@ -91,7 +91,7 @@ curl --request GET \
 ##### Request:
 ```bash
 curl --request POST \
-  --url https://<Your Domain>/<Stage>/api/content \
+  --url https://<Your Domain>/<Stage>/api/settings \
   --header <Authentication Token> \
   --header 'content-type: application/json' \
   --data <Request Body>
@@ -139,7 +139,7 @@ curl --request POST \
 ##### Request:
 ```bash
 curl --request PUT \
-  --url https://<Your Domain>/<Stage>/api/content/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+  --url https://<Your Domain>/<Stage>/api/settings/18b65950-db36-11e7-8767-8d3270df2907 \
   --header <Authentication Token> \
   --header 'content-type: application/json' \
   --data <Request Body>
@@ -175,7 +175,7 @@ curl --request PUT \
 ##### Request:
 ```bash
 curl --request DELETE \
-  --url https://<Your Domain>/<Stage>/api/content/18b65950-db36-11e7-8767-8d3270df2907 \
+  --url https://<Your Domain>/<Stage>/api/settings/18b65950-db36-11e7-8767-8d3270df2907 \
   --header <Authentication Token> \
   --header 'content-type: application/json'
 ```
