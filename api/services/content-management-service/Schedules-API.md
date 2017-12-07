@@ -100,7 +100,7 @@ curl --request POST \
 
 | Property              | Value                    |
 |-----------------------|--------------------------|
-| Lambda name           | update_setting           |
+| Lambda name           | update_schedule          |
 | Handler               | src/schedule/update.update|
 | Responsibility        | Update schedule          |
 | Authorisation required| Yes                      |
