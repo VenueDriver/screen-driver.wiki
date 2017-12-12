@@ -2,7 +2,7 @@
     * Services
         * Content Management
             * [Content](Content-API)
-            * [DynamoDB Streams](DDB-Streams)
+            * [DynamoDB Streams](DynamoDB-Streams)
             * [Schedules](Schedules-API)
             * [Settings](Settings-API)
             * [Venues](Venues-API)
