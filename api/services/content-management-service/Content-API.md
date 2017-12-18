@@ -1,4 +1,4 @@
-Content API intended for work content url-s and their user-friendly names
+Content API intended for work with content URLs and their user-friendly names
 
 ### API Resources
 
@@ -15,7 +15,7 @@ Content API intended for work content url-s and their user-friendly names
 |-----------------------|--------------------------|
 | Lambda name           | get_content_list         |
 | Handler               | src/content/list.list    |
-| Responsibility        | Return list of all urls  |
+| Responsibility        | Return list of all URLs  |
 | Authorisation required| No                       |
 
 #### Example
