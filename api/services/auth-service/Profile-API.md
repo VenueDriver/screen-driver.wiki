@@ -5,9 +5,9 @@ Profile API intended for managing user profile: perform email changing, password
 | Endpoint              | Supported HTTP methods   |
 |:----------------------|:-------------------------|
 |[api/auth/profile](#resource-uri-apiauthprofile)| PUT |
-|[api/auth/profile/change_password](#resource-uri-apiauthchangepassword)| POST |
-|[api/auth/profile/password/reset](#resource-uri-apiauthpasswordreset)| POST |
-|[api/auth/profile/password/reset/confirm](#resource-uri-apiauthpasswordresetconfirm)| POST |
+|[api/auth/profile/change_password](#resource-uri-apiauthprofilechangepassword)| POST |
+|[api/auth/profile/password/reset](#resource-uri-apiauthprofilepasswordreset)| POST |
+|[api/auth/profile/password/reset/confirm](#resource-uri-apiauthprofilepasswordresetconfirm)| POST |
 
 
 ## Resource URI: `api/auth/profile`
