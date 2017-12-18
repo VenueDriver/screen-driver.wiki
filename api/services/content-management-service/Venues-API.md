@@ -135,7 +135,7 @@ curl --request POST \
                 {
                     "name": "B"
                 }
-        	]
+            ]
         }
     ]
 }
