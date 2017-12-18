@@ -6,3 +6,5 @@
             * [Schedules](Schedules-API)
             * [Settings](Settings-API)
             * [Venues](Venues-API)
+        * Auth
+            * [Users](Users-API)
