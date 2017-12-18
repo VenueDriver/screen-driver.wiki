@@ -9,3 +9,4 @@
         * Auth
             * [Users](Users-API)
             * [Profile](Profile-API)
+            * [Auth](Auth-API)
