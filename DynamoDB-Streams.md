@@ -29,12 +29,12 @@ Kiosk should listen this events and change the content according to this changes
         "priority": "9a0a758a",
         "enabled": true,
         "forciblyEnabled": false,
-        "_rev": 65,
+        "_rev": 2,
         "config": {
           "203ee7e0-ceb7-11e7-aaa7-85a989d96d36": "5d592920-cebb-11e7-8412-27a3d77ad0a3",
           "cd95afa0-d911-11e7-ba25-f17047ae6151": "83870720-da9b-11e7-b8d4-2b9e0a53fc42",
           "be1b34c0-d112-11e7-bd9c-6dabe28d404d": "5d592920-cebb-11e7-8412-27a3d77ad0a3"
-        },
+        }
       }
     ],
     "content": [
@@ -75,11 +75,11 @@ Kiosk should listen this events and change the content according to this changes
             "screens": [
               {
                 "id": "203ee7e0-ceb7-11e7-aaa7-85a989d96d36",
-                "name": "A",
+                "name": "A"
               },
               {
                 "id": "be1b34c0-d112-11e7-bd9c-6dabe28d404d",
-                "name": "B",
+                "name": "B"
               }
             ]
           }
@@ -102,7 +102,7 @@ Kiosk should listen this events and change the content according to this changes
 | Sent data             | Nothing                  |
 
 #### Pusher message example
-```
+```json
 {
   "message": {}
 }

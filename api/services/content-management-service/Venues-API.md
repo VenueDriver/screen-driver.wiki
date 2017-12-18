@@ -25,8 +25,8 @@ Venues API intended for work with location hierarchy (venues/screen groups/scree
 ##### Request:
 ```bash
 curl --request GET \
-  --url https://<Your Domain>/<Stage>/api/venues \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/venues \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
@@ -83,10 +83,10 @@ curl --request GET \
 ##### Request:
 ```bash
 curl --request POST \
-  --url https://<Your Domain>/<Stage>/api/venues \
-  --header <Authentication Token> \
-  --header 'content-type: application/json' \
-  --data <Request Body>
+     --url https://<Your Domain>/<Stage>/api/venues \
+     --header <Authentication Token> \
+     --header 'content-type: application/json' \
+     --data <Request Body>
 ```
 
 ##### Response:
@@ -143,10 +143,10 @@ curl --request POST \
 ##### Request:
 ```bash
 curl --request PUT \
-  --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
-  --header <Authentication Token> \
-  --header 'content-type: application/json' \
-  --data <Request Body>
+     --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+     --header <Authentication Token> \
+     --header 'content-type: application/json' \
+     --data <Request Body>
 ```
 
 ##### Response:
@@ -184,9 +184,9 @@ curl --request PUT \
 ##### Request:
 ```bash
 curl --request DELETE \
-  --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
-  --header <Authentication Token> \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/venues/9e028eb0-d8fe-11e7-9bde-e16d945fa63f \
+     --header <Authentication Token> \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
@@ -210,9 +210,9 @@ Status: 200 OK
 ##### Request:
 ```bash
 curl --request DELETE \
-  --url https://<Your Domain>/<Stage>/api/venues/<venue_id>/screen_groups/<group_id> \
-  --header <Authentication Token> \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/venues/<venue_id>/screen_groups/<group_id> \
+     --header <Authentication Token> \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
@@ -236,9 +236,9 @@ Status: 200 OK
 ##### Request:
 ```bash
 curl --request DELETE \
-  --url https://<Your Domain>/<Stage>/api/venues/<venue_id>/screen_groups/<group_id>/screens/<screen_id> \
-  --header <Authentication Token> \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/venues/<venue_id>/screen_groups/<group_id>/screens/<screen_id> \
+     --header <Authentication Token> \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:

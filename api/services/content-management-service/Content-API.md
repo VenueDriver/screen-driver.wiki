@@ -22,8 +22,8 @@ Content API intended for work content url-s and their user-friendly names
 ##### Request:
 ```bash
 curl --request GET \
-  --url https://<Your Domain>/<Stage>/api/content \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/content \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
@@ -35,8 +35,7 @@ curl --request GET \
         "id": "5d592920-cebb-11e7-8412-27a3d77ad0a3",
         "url": "https://example.com",
         "short_name": "Example"
-    },
-    ...
+    }
 ]
 ```
 
@@ -60,16 +59,16 @@ curl --request GET \
 ##### Request:
 ```bash
 curl --request POST \
-  --url https://<Your Domain>/<Stage>/api/content \
-  --header <Authentication Token> \
-  --header 'content-type: application/json' \
-  --data <Request Body>
+     --url https://<Your Domain>/<Stage>/api/content \
+     --header <Authentication Token> \
+     --header 'content-type: application/json' \
+     --data <Request Body>
 ```
 
 ##### Response:
 ```json
 {
-    "id": "83870720-da9b-11e7-b8d4-2b9e0a53fc42"
+    "id": "83870720-da9b-11e7-b8d4-2b9e0a53fc42",
     "short_name": "Example",
     "url": "https://example.com"
 }

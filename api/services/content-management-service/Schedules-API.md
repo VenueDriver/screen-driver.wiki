@@ -23,8 +23,8 @@ Schedules API intended for managing the time, when setting should be applied.
 ##### Request:
 ```bash
 curl --request GET \
-  --url https://<Your Domain>/<Stage>/api/schedules \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/schedules \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
@@ -35,7 +35,7 @@ curl --request GET \
         "id": "639ded70-cebb-11e7-8f9b-bd873de6cc89",
         "settingId": "4fd27bd0-cebb-11e7-9df4-19bbe9f928c1",
         "eventCron": "0 0 8 28 DEC * 2017",
-        "endEventCron": "0 15 17 3 JAN * 2018",
+        "endEventCron": "0 30 21 29 DEC * 2017",
         "periodicity": "ONE_TIME",
         "enabled": true,
         "_rev": 16
@@ -48,7 +48,7 @@ curl --request GET \
         "periodicity": "REPEATABLE",
         "enabled": true,
         "_rev": 8
-    },
+    }
 ]
 ```
 
@@ -65,20 +65,20 @@ curl --request GET \
 ##### Request body:
 ```json
 {
-	"enabled":true,
-	"eventCron":"0 0 8 * * SUN,FRI",
-	"endEventCron":"0 0 10 * * SUN,FRI",
-	"settingId":"c615fb70-bf14-11e7-9c67-f911f7de7ded",
-	"periodicity":"REPEATABLE"
+    "enabled": true,
+    "eventCron": "0 0 8 * * SUN,FRI",
+    "endEventCron": "0 0 10 * * SUN,FRI",
+    "settingId": "c615fb70-bf14-11e7-9c67-f911f7de7ded",
+    "periodicity": "REPEATABLE"
 }
 ```
 ##### Request:
 ```bash
 curl --request POST \
-  --url https://<Your Domain>/<Stage>/api/schedules \
-  --header <Authentication Token> \
-  --header 'content-type: application/json' \
-  --data <Request Body>
+     --url https://<Your Domain>/<Stage>/api/schedules \
+     --header <Authentication Token> \
+     --header 'content-type: application/json' \
+     --data <Request Body>
 ```
 
 ##### Response:
@@ -109,34 +109,34 @@ curl --request POST \
 ##### Request body:
 ```json
 {
-	"id":"396c9320-db46-11e7-889a-695a9f18ed42",
-	"settingId":"c615fb70-bf14-11e7-9c67-f911f7de7ded",
-	"eventCron":"0 0 8 * * SUN,MON,FRI",
-	"endEventCron":"0 0 13 * * SUN,MON,FRI",
-	"periodicity":"REPEATABLE",
-	"enabled":true,
-	"_rev":0
+    "id": "396c9320-db46-11e7-889a-695a9f18ed42",
+    "settingId": "c615fb70-bf14-11e7-9c67-f911f7de7ded",
+    "eventCron": "0 0 8 * * SUN,MON,FRI",
+    "endEventCron": "0 0 13 * * SUN,MON,FRI",
+    "periodicity": "REPEATABLE",
+    "enabled": true,
+    "_rev": 0
 }
 ```
 ##### Request:
 ```bash
 curl --request PUT \
-  --url https://<Your Domain>/<Stage>/api/schedules/396c9320-db46-11e7-889a-695a9f18ed42 \
-  --header <Authentication Token> \
-  --header 'content-type: application/json' \
-  --data <Request Body>
+     --url https://<Your Domain>/<Stage>/api/schedules/396c9320-db46-11e7-889a-695a9f18ed42 \
+     --header <Authentication Token> \
+     --header 'content-type: application/json' \
+     --data <Request Body>
 ```
 
 ##### Response:
 ```json
 {
-	"id":"396c9320-db46-11e7-889a-695a9f18ed42",
-	"settingId":"c615fb70-bf14-11e7-9c67-f911f7de7ded",
-	"eventCron":"0 0 8 * * SUN,MON,FRI",
-	"endEventCron":"0 0 13 * * SUN,MON,FRI",
-	"periodicity":"REPEATABLE",
-	"enabled":true,
-	"_rev":1
+    "id": "396c9320-db46-11e7-889a-695a9f18ed42",
+    "settingId": "c615fb70-bf14-11e7-9c67-f911f7de7ded",
+    "eventCron": "0 0 8 * * SUN,MON,FRI",
+    "endEventCron": "0 0 13 * * SUN,MON,FRI",
+    "periodicity": "REPEATABLE",
+    "enabled": true,
+    "_rev": 1
 }
 ```
 
@@ -155,9 +155,9 @@ curl --request PUT \
 ##### Request:
 ```bash
 curl --request DELETE \
-  --url https://<Your Domain>/<Stage>/api/schedules/396c9320-db46-11e7-889a-695a9f18ed42 \
-  --header <Authentication Token> \
-  --header 'content-type: application/json'
+     --url https://<Your Domain>/<Stage>/api/schedules/396c9320-db46-11e7-889a-695a9f18ed42 \
+     --header <Authentication Token> \
+     --header 'content-type: application/json'
 ```
 
 ##### Response:
